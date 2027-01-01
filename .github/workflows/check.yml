@@ -20,7 +20,7 @@ on:
       timeout:
         description: '单节点检测超时（秒）'
         required: false
-        default: '20'
+        default: '15'
 
 permissions:
   contents: read
